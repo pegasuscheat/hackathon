@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Deepfake Detection Image Upload</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <div class="menu">
+        <ul>
+            <li><a href="#">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+    </div>
+
+    <div class="upload-container">
+        <h1>Upload an Image for Deepfake Detection</h1>
+
+        <form id="upload-form" enctype="multipart/form-data">
+            <input type="file" id="image-input" accept="image/*">
+            <label for="image-input" class="file-label">Choose an image</label>
+            <button type="submit">Analyze Image</button>
+        </form>
+
+        <div id="preview-area">
+            <img id="image-preview" src="#" alt="Image Preview">
+        </div>
+
+        <p id="result-message"></p>
+    </div>
+
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
